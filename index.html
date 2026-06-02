@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlugGo | Plug in. Power up. Go.</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-hdr" id="site-hdr">
+      <div class="container nav-in">
+        <div class="logo">Plug<em>Go</em></div>
+        <ul class="nav-ul">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#solution">Solution</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+        </ul>
+        <div class="nav-r">
+          <a href="#cta" class="btn btn-outline btn-sm">Join Waitlist</a>
+          <button class="launch-btn" onclick="openApp()">⚡ Launch App</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- LANDING PAGE -->
+    <main id="landing">
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="h-bg">
+          <div class="h-grid"></div>
+          <div class="orb o1"></div>
+          <div class="orb o2"></div>
+          <div class="orb o3"></div>
+        </div>
+        <div class="container h-inner">
+          <div>
+            <div style="margin-bottom: 18px">
+              <span class="tag tag-p">⚡ Smart EV Charging Platform</span>
+            </div>
+            <h1 class="hero-h">
+              Plug in.<br /><span class="y">Power up.</span><br /><span
+                class="ghost"
+                >Go.</span
+              >
+            </h1>
+            <p class="h-desc">
+              PlugGo is a modern EV charging platform that helps drivers find
+              nearby stations, check live availability, reserve a spot, and pay
+              — all without switching between multiple apps.
+            </p>
+            <div class="h-cta">
+              <button
+                class="btn btn-yellow"
+                onclick="openApp()"
+                style="font-size: 1rem; padding: 14px 28px"
+              >
+                ⚡ Launch App
+              </button>
+              <a href="#features" class="btn btn-outline">See Features</a>
+            </div>
+            <div class="h-pills">
+              <div class="pill"><strong>Real-time</strong> availability</div>
+              <div class="pill"><strong>Fast</strong> reservation</div>
+              <div class="pill"><strong>One-app</strong> payment</div>
+              <div class="pill"><strong>500+</strong> planned stations</div>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div class="phone">
+              <div class="ph-screen">
+                <div class="ph-top">
+                  <h4>Find your nearest charger</h4>
+                  <p>Fast, smart and simple charging on the go.</p>
+                  <div class="ph-srch">
+                    🔍 Search area, charger type, power…
+                  </div>
+                </div>
+                <div class="ph-map">
+                  <div class="ph-mg"></div>
+                  <div class="ph-you"></div>
+                  <div class="ph-pin" style="top: 27%; left: 23%">
+                    <div class="ph-pd ph-av"></div>
+                  </div>
+                  <div class="ph-pin" style="top: 51%; left: 64%">
+                    <div class="ph-pd ph-av"></div>
+                  </div>
+                  <div class="ph-pin" style="top: 69%; left: 41%">
+                    <div class="ph-pd ph-bz"></div>
+                  </div>
+                  <div class="ph-card">
+                    <h5>PlugGo Fast Hub Central</h5>
+                    <p>Available · 0.6 km · 150kW Fast charging</p>
+                    <div class="ph-bds">
+                      <span class="phb phb-g">Available</span>
+                      <span class="phb phb-y">Reserve</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-glow"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TICKER -->
+      <div class="brand-strip">
+        <div class="brand-track" id="ticker"></div>
+      </div>
+
+      <!-- FEATURES -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-p">Why PlugGo</span>
+            </div>
+            <h2>Why drivers choose <em>PlugGo</em></h2>
+            <p>
+              One platform built around the real pain points of EV drivers —
+              finding chargers, real-time status, reservations, and payments.
+            </p>
+          </div>
+          <div class="feat-grid">
+            <div class="fc">
+              <div class="fc-ico">📍</div>
+              <h3>Nearby Chargers</h3>
+              <p>
+                Find the closest EV stations on an interactive map with live
+                status indicators.
+              </p>
+            </div>
+            <div class="fc">
+              <div class="fc-ico">⚡</div>
+              <h3>Real-Time Availability</h3>
+              <p>
+                See which connectors are free, occupied or out of service before
+                you arrive.
+              </p>
+            </div>
+            <div class="fc">
+              <div class="fc-ico">📅</div>
+              <h3>Smart Reservation</h3>
+              <p>
+                Book a specific charger in advance and skip the wait during peak
+                hours.
+              </p>
+            </div>
+            <div class="fc">
+              <div class="fc-ico">💳</div>
+              <h3>In-App Payment</h3>
+              <p>
+                Pay directly inside the app — no more juggling multiple station
+                systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROBLEM/SOL -->
+      <section class="section" id="solution">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-p">Problem & Solution</span>
+            </div>
+            <h2>Built to fix EV charging <em>frustration</em></h2>
+          </div>
+          <div class="ps-grid">
+            <div class="ps-p prob">
+              <h3>❌ The Problem</h3>
+              <ul class="ps-ul">
+                <li>EV drivers can't easily find nearby charging stations.</li>
+                <li>
+                  Chargers are often occupied or out of service unexpectedly.
+                </li>
+                <li>Payment systems vary wildly and are often inconvenient.</li>
+                <li>
+                  Drivers waste time checking multiple apps and locations.
+                </li>
+              </ul>
+            </div>
+            <div class="ps-p sol">
+              <h3>✓ The Solution</h3>
+              <ul class="ps-ul">
+                <li>PlugGo shows all stations on one unified live platform.</li>
+                <li>
+                  Real-time status so you check availability before leaving
+                  home.
+                </li>
+                <li>
+                  Reserve a charger in advance — always have your slot ready.
+                </li>
+                <li>One seamless payment for any session, any station.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEPS -->
+      <section class="section">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-y">How It Works</span>
+            </div>
+            <h2>From search to charge <em>in 4 steps</em></h2>
+            <p>
+              A simple, stress-free journey from opening the app to powering up
+              your vehicle.
+            </p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-n">1</div>
+              <h3>Open the App</h3>
+              <p>
+                Launch PlugGo and allow location access to see chargers near you
+                instantly.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-n">2</div>
+              <h3>Find a Charger</h3>
+              <p>
+                Compare stations by distance, status, connector type, speed and
+                price.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-n">3</div>
+              <h3>Reserve Your Spot</h3>
+              <p>
+                Book ahead to avoid long waits or arriving to find a full
+                station.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-n">4</div>
+              <h3>Charge & Pay</h3>
+              <p>
+                Start your session and complete payment directly inside the app.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUSINESS -->
+      <section class="section" id="business">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-p">Business Model</span>
+            </div>
+            <h2>Simple, scalable <em>revenue</em></h2>
+            <p>
+              PlugGo earns through multiple streams designed for both drivers
+              and station owners.
+            </p>
+          </div>
+          <div class="biz">
+            <div class="biz-c">
+              <div class="bi">💸</div>
+              <h3>Session Commission</h3>
+              <p>
+                PlugGo earns a small percentage from every charging session
+                completed through the platform.
+              </p>
+            </div>
+            <div class="biz-c">
+              <div class="bi">📌</div>
+              <h3>Station Listing & Placement</h3>
+              <p>
+                Station owners pay to list their chargers and access premium
+                placement for higher visibility.
+              </p>
+            </div>
+            <div class="biz-c">
+              <div class="bi">⭐</div>
+              <h3>Premium Subscriptions</h3>
+              <p>
+                Paid driver plans include smart route planning, priority
+                reservations, and full charging history.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TABLE -->
+      <section class="section">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-y">Competitive Advantage</span>
+            </div>
+            <h2>PlugGo vs <em>the competition</em></h2>
+            <p>
+              The only platform combining all the features EV drivers actually
+              need.
+            </p>
+          </div>
+          <div class="tw">
+            <table>
+              <thead>
+                <tr>
+                  <th>Platform</th>
+                  <th>Find Chargers</th>
+                  <th>Reservation</th>
+                  <th>In-App Payment</th>
+                  <th>Real-Time Status</th>
+                  <th>Route Planning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ChargePoint</td>
+                  <td class="yes">✔</td>
+                  <td class="lim">△</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                </tr>
+                <tr>
+                  <td>EVgo</td>
+                  <td class="yes">✔</td>
+                  <td class="no">✖</td>
+                  <td class="yes">✔</td>
+                  <td class="lim">△</td>
+                  <td class="yes">✔</td>
+                </tr>
+                <tr>
+                  <td>PlugShare</td>
+                  <td class="yes">✔</td>
+                  <td class="no">✖</td>
+                  <td class="no">✖</td>
+                  <td class="lim">△</td>
+                  <td class="yes">✔</td>
+                </tr>
+                <tr>
+                  <td>Tesla App</td>
+                  <td class="yes">✔</td>
+                  <td class="no">✖</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                </tr>
+                <tr>
+                  <td>⚡ PlugGo</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                  <td class="yes">✔</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <div class="sh">
+            <div style="margin-bottom: 12px">
+              <span class="tag tag-p">Roadmap</span>
+            </div>
+            <h2>The road <em>ahead</em></h2>
+          </div>
+          <div class="rm">
+            <div class="rm-i">
+              <div class="rm-date">Q1 2026</div>
+              <div class="rm-txt">
+                Launch PlugGo mobile app with map, reservation, and payment in
+                key cities.
+              </div>
+            </div>
+            <div class="rm-i">
+              <div class="rm-date">Q2 2026</div>
+              <div class="rm-txt">
+                Partner with more networks and expand station coverage to major
+                urban centres.
+              </div>
+            </div>
+            <div class="rm-i">
+              <div class="rm-date">Q3 2026</div>
+              <div class="rm-txt">
+                Add smart route planning, full charging history, and premium
+                subscription tiers.
+              </div>
+            </div>
+            <div class="rm-i">
+              <div class="rm-date">2027</div>
+              <div class="rm-txt">
+                Become the leading all-in-one EV charging platform across
+                regional markets.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-s" id="cta">
+        <div class="container">
+          <div class="cta-box">
+            <h2>Ready to power your next journey?</h2>
+            <p>
+              Join PlugGo and be among the first to experience a smarter way to
+              find, reserve and pay for EV charging.
+            </p>
+            <form class="cta-form" onsubmit="joinWL(event)">
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+                id="wl-em"
+              />
+              <button type="submit" class="btn btn-yellow">
+                Join Waitlist →
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container foot-in">
+        <div class="foot-logo">Plug<em>Go</em></div>
+        <div class="foot-copy">© 2026 PlugGo · Plug in. Power up. Go.</div>
+        <button class="btn btn-primary btn-sm" onclick="openApp()">
+          ⚡ Launch App
+        </button>
+      </div>
+    </footer>
+
+    <!-- APP OVERLAY -->
+    <div id="app-ov">
+      <div class="app-hdr">
+        <div class="app-nav">
+          <div class="app-logo">Plug<em>Go</em></div>
+          <div class="app-tabs">
+            <button class="app-tab active" onclick="showPg('find')">
+              🗺 Find Stations
+            </button>
+            <button class="app-tab" onclick="showPg('reserve')">
+              📅 Reservations
+            </button>
+            <button class="app-tab" onclick="showPg('payment')">
+              💳 Payment
+            </button>
+          </div>
+          <button class="app-close" onclick="closeApp()">✕</button>
+        </div>
+      </div>
+      <div
+        id="almaty-app-shell"
+        style="
+          display: none;
+          flex: 1;
+          overflow: hidden;
+          height: 100%;
+          min-height: 0;
+        "
+      >
+        <div id="app">
+          <div id="sidebar">
+            <div id="header">
+              <div class="logo">
+                <div class="plug-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2L6 10h4v4l6-8h-4V2zM8 14v6h2v2h4v-2h2v-6H8z"
+                    />
+                  </svg>
+                </div>
+                <div class="logo-text">Plug<span>GO</span></div>
+              </div>
+              <div class="tagline">EV Charging Network · Almaty, KZ</div>
+            </div>
+
+            <div id="stats-bar">
+              <div class="stat">
+                <div class="stat-val" id="s-count">43</div>
+                <div class="stat-label">Stations</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val" id="s-fast">8</div>
+                <div class="stat-label">Fast DC</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val" id="s-brands">8</div>
+                <div class="stat-label">Networks</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val">24/7</div>
+                <div class="stat-label">Most open</div>
+              </div>
+            </div>
+
+            <div id="search-bar">
+              <span class="search-icon">⌕</span>
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Search stations, brands, addresses…"
+              />
+            </div>
+
+            <div id="filter-section">
+              <div id="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Tesla">Tesla</button>
+                <button class="filter-btn" data-filter="BMW">BMW</button>
+                <button class="filter-btn" data-filter="Porsche">
+                  Porsche
+                </button>
+                <button class="filter-btn" data-filter="MyCharge">
+                  MyCharge
+                </button>
+                <button class="filter-btn" data-filter="VOLTAU">VOLTAU</button>
+                <button class="filter-btn" data-filter="Other">Other</button>
+              </div>
+              <div id="sort-speed-row">
+                <select class="sort-select" id="sort-select">
+                  <option value="default">Sort: Default</option>
+                  <option value="rating">Sort: Rating ↓</option>
+                  <option value="name">Sort: Name A–Z</option>
+                  <option value="distance">Sort: Nearest first</option>
+                </select>
+                <button class="speed-toggle" id="speed-toggle" data-fast="0">
+                  ⚡ Fast only
+                </button>
+              </div>
+            </div>
+
+            <div id="toolbar">
+              <button class="tool-btn" id="btn-nearest" onclick="findNearest()">
+                <span class="tool-icon">◎</span>Nearest
+              </button>
+              <button
+                class="tool-btn"
+                id="btn-favs-show"
+                onclick="showTab('favs')"
+              >
+                <span class="tool-icon">★</span>Favourites
+              </button>
+              <button class="tool-btn" onclick="showTab('cost')">
+                <span class="tool-icon">₸</span>Cost Calc
+              </button>
+              <button class="tool-btn" onclick="showTab('range')">
+                <span class="tool-icon">⚡</span>Range
+              </button>
+            </div>
+
+            <div class="section-divider">
+              <span>Stations</span>
+              <span class="count-badge" id="list-count">43</span>
+            </div>
+
+            <div id="station-list"></div>
+            <div id="no-results">No stations match your search.</div>
+
+            <div id="bottom-panel">
+              <div id="tab-bar">
+                <button class="tab-btn active" onclick="showTab('range')">
+                  ⚡ Range
+                </button>
+                <button class="tab-btn" onclick="showTab('cost')">
+                  ₸ Cost
+                </button>
+                <button class="tab-btn" onclick="showTab('favs')">
+                  ★ Saved
+                </button>
+              </div>
+
+              <div id="tab-range" class="tab-content active">
+                <div class="panel-label">
+                  Battery level: <span id="bat-out">60</span>%
+                </div>
+                <div class="range-row">
+                  <input
+                    type="range"
+                    id="bat-slider"
+                    min="5"
+                    max="100"
+                    value="60"
+                    step="5"
+                  /><span class="range-val" id="bat-val">60%</span>
+                </div>
+                <div class="panel-label">
+                  Full-charge range: <span id="range-out">400</span> km
+                </div>
+                <div class="range-row">
+                  <input
+                    type="range"
+                    id="range-slider"
+                    min="100"
+                    max="700"
+                    value="400"
+                    step="10"
+                  /><span class="range-val" id="range-val">400km</span>
+                </div>
+                <div id="range-result" style="margin-top: 6px">
+                  Click a station to check if you can reach it.
+                </div>
+              </div>
+
+              <div id="tab-cost" class="tab-content">
+                <div class="panel-label">Tariff / network</div>
+                <select class="net-select" id="net-select">
+                  <option value="45">VOLTAU — ~45 ₸/kWh</option>
+                  <option value="50">Tesla — ~50 ₸/kWh</option>
+                  <option value="40">MyCharge — ~40 ₸/kWh</option>
+                  <option value="55">Porsche — ~55 ₸/kWh</option>
+                  <option value="42">BMW — ~42 ₸/kWh</option>
+                  <option value="48">Deltrix — ~48 ₸/kWh</option>
+                  <option value="custom">Custom rate…</option>
+                </select>
+                <div class="panel-label">kWh to charge</div>
+                <div class="range-row">
+                  <input
+                    type="range"
+                    id="kwh-slider"
+                    min="5"
+                    max="100"
+                    value="40"
+                    step="5"
+                  /><span class="range-val" id="kwh-val">40 kWh</span>
+                </div>
+                <div class="cost-grid">
+                  <div class="cost-card">
+                    <div class="cost-card-label">Total cost</div>
+                    <div class="cost-card-val" id="cost-total">0</div>
+                    <div class="cost-card-unit">tenge (₸)</div>
+                  </div>
+                  <div class="cost-card">
+                    <div class="cost-card-label">vs petrol*</div>
+                    <div class="cost-card-val" id="cost-petrol">0</div>
+                    <div class="cost-card-unit">tenge saved</div>
+                  </div>
+                </div>
+                <div id="cost-result">
+                  *Assumes 8L/100km @ 200₸/L petrol equivalent
+                </div>
+              </div>
+
+              <div id="tab-favs" class="tab-content">
+                <div id="favs-list"></div>
+                <div class="favs-empty" id="favs-empty" style="display: none">
+                  No saved stations yet.<br />Tap ★ on any station to save it.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="map-container">
+            <div id="map-header">
+              <div class="live-dot"></div>
+              <div class="map-title">PlugGO · Almaty EV Map</div>
+            </div>
+            <button id="locate-btn" onclick="locateUser()">
+              ◎ My Location
+            </button>
+            <div id="map"></div>
+
+            <div id="detail-panel">
+              <button class="detail-close" onclick="closeDetail()">✕</button>
+              <div id="detail-content"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-body">
+        <!-- FIND -->
+        <div class="app-pg active" id="apg-find">
+          <div class="ap-hd">
+            <span class="tag tag-p" style="margin-bottom: 10px"
+              >⚡ Live Network</span
+            >
+            <div class="ap-title">
+              Find Nearby <span>Charging Stations</span>
+            </div>
+            <div class="ap-sub">
+              Real-time availability. Click any station to reserve.
+            </div>
+          </div>
+          <div class="stats-row">
+            <div class="sb">
+              <div class="sv" id="sv-t">12</div>
+              <div class="sl2">Total</div>
+            </div>
+            <div class="sb">
+              <div class="sv" id="sv-a" style="color: var(--green)">—</div>
+              <div class="sl2">Available</div>
+            </div>
+            <div class="sb">
+              <div class="sv" id="sv-b" style="color: var(--orange)">—</div>
+              <div class="sl2">Occupied</div>
+            </div>
+            <div class="sb">
+              <div class="sv" id="sv-o" style="color: var(--red)">—</div>
+              <div class="sl2">Offline</div>
+            </div>
+          </div>
+          <div class="map-box">
+            <div class="mg"></div>
+            <div class="mrd mrh" style="top: 38%"></div>
+            <div class="mrd mrh" style="top: 64%"></div>
+            <div class="mrd mrv" style="left: 31%"></div>
+            <div class="mrd mrv" style="left: 66%"></div>
+            <div class="myou" style="top: 50%; left: 48%"></div>
+            <div id="mpins"></div>
+            <div class="mleg">
+              <div class="mli">
+                <div class="mld" style="background: var(--green)"></div>
+                Available
+              </div>
+              <div class="mli">
+                <div class="mld" style="background: var(--orange)"></div>
+                Occupied
+              </div>
+              <div class="mli">
+                <div class="mld" style="background: var(--red)"></div>
+                Offline
+              </div>
+              <div class="mli">
+                <div class="mld" style="background: var(--y)"></div>
+                You
+              </div>
+            </div>
+          </div>
+          <div class="s-row">
+            <span>🔍</span
+            ><input
+              type="text"
+              placeholder="Search stations…"
+              id="si"
+              oninput="filterSt()"
+            />
+          </div>
+          <div class="fr">
+            <div class="fch on" onclick="setF(this, 'all')">All</div>
+            <div class="fch" onclick="setF(this, 'available')">Available</div>
+            <div class="fch" onclick="setF(this, 'fast')">Fast (50kW+)</div>
+            <div class="fch" onclick="setF(this, 'ultra')">
+              Ultra-Fast (150kW+)
+            </div>
+            <div class="fch" onclick="setF(this, 'ccs')">CCS</div>
+            <div class="fch" onclick="setF(this, 'chademo')">CHAdeMO</div>
+          </div>
+          <div class="sg" id="sg"></div>
+        </div>
+
+        <!-- RESERVATIONS -->
+        <div class="app-pg" id="apg-reserve">
+          <div class="ap-hd">
+            <span class="tag tag-p" style="margin-bottom: 10px"
+              >📅 My Bookings</span
+            >
+            <div class="ap-title">Your <span>Reservations</span></div>
+            <div class="ap-sub">
+              Manage active, upcoming and completed sessions.
+            </div>
+          </div>
+          <div id="rlist"></div>
+        </div>
+
+        <!-- PAYMENT -->
+        <div class="app-pg" id="apg-payment">
+          <div class="ap-hd">
+            <span class="tag tag-p" style="margin-bottom: 10px"
+              >💳 Checkout</span
+            >
+            <div class="ap-title">Complete <span>Payment</span></div>
+            <div class="ap-sub">256-bit SSL encrypted · PCI DSS compliant.</div>
+          </div>
+          <div class="pl">
+            <div>
+              <div class="cv">
+                <div class="cvl">PlugGo</div>
+                <div class="cvc">💳</div>
+                <div class="cvn" id="cvn">•••• •••• •••• ••••</div>
+                <div class="cvb">
+                  <div>
+                    <span>CARDHOLDER</span><strong id="cvnm">FULL NAME</strong>
+                  </div>
+                  <div>
+                    <span>EXPIRES</span><strong id="cvex">MM/YY</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="pc">
+                <p
+                  style="
+                    font-weight: 700;
+                    margin-bottom: 13px;
+                    font-size: 0.93rem;
+                  "
+                >
+                  Payment Method
+                </p>
+                <div class="pms">
+                  <div class="pm on" onclick="selPM(this, 'card')">
+                    💳<span>Card</span>
+                  </div>
+                  <div class="pm" onclick="selPM(this, 'apple')">
+                    🍎<span>Apple Pay</span>
+                  </div>
+                  <div class="pm" onclick="selPM(this, 'google')">
+                    🔵<span>Google Pay</span>
+                  </div>
+                  <div class="pm" onclick="selPM(this, 'crypto')">
+                    ₿<span>Crypto</span>
+                  </div>
+                </div>
+                <div id="cff">
+                  <div class="fg">
+                    <label class="fl">Card Number</label>
+                    <div class="cnbw">
+                      <input
+                        class="fi"
+                        id="ccn"
+                        placeholder="1234 5678 9012 3456"
+                        maxlength="19"
+                        oninput="fmtCN(this)"
+                        onkeyup="updCV()"
+                      /><span class="cnbb" id="ccbr">💳</span>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 1fr 1fr;
+                      gap: 11px;
+                    "
+                  >
+                    <div class="fg">
+                      <label class="fl">Expiry</label
+                      ><input
+                        class="fi"
+                        id="cce"
+                        placeholder="MM/YY"
+                        maxlength="5"
+                        oninput="fmtEX(this)"
+                        onkeyup="updCV()"
+                      />
+                    </div>
+                    <div class="fg">
+                      <label class="fl">CVV</label
+                      ><input
+                        class="fi"
+                        id="ccc"
+                        placeholder="•••"
+                        maxlength="3"
+                        type="password"
+                      />
+                    </div>
+                  </div>
+                  <div class="fg">
+                    <label class="fl">Name on Card</label
+                    ><input
+                      class="fi"
+                      id="ccnm"
+                      placeholder="Full Name"
+                      oninput="updCV()"
+                    />
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="ptb" id="ptb">
+                  <p style="color: var(--muted); font-size: 0.84rem">
+                    No session selected.
+                    <a
+                      href="#"
+                      onclick="
+                        showPg('find');
+                        return false;
+                      "
+                      style="color: var(--p)"
+                      >Find a station →</a
+                    >
+                  </p>
+                </div>
+                <button
+                  class="btn btn-yellow btn-full"
+                  onclick="doPay()"
+                  style="font-size: 0.95rem; padding: 13px"
+                >
+                  🔒 Pay Now
+                </button>
+                <div class="sn">
+                  🔐 Encrypted · PCI DSS Compliant · Safe & Secure
+                </div>
+              </div>
+            </div>
+            <div class="psc">
+              <p style="font-weight: 700; margin-bottom: 16px">Order Summary</p>
+              <div class="sr">
+                <span class="sl">Service</span><span>EV Charging Session</span>
+              </div>
+              <div class="sr">
+                <span class="sl">Duration</span><span id="ssd">—</span>
+              </div>
+              <div class="sr">
+                <span class="sl">Power</span><span id="ssp">—</span>
+              </div>
+              <div class="sr">
+                <span class="sl">Station</span><span id="sss">—</span>
+              </div>
+              <div class="sr">
+                <span class="sl">Subtotal</span><span id="ssub">€0.00</span>
+              </div>
+              <div class="sr">
+                <span class="sl">Platform Fee (5%)</span
+                ><span id="sfee">€0.00</span>
+              </div>
+              <div class="sr">
+                <span class="sl">VAT (20%)</span><span id="stax">€0.00</span>
+              </div>
+              <div class="divider"></div>
+              <div class="str">
+                <span>Total</span><span class="sa" id="stot">€0.00</span>
+              </div>
+              <div
+                style="
+                  margin-top: 13px;
+                  background: var(--bg2);
+                  border: 1px solid var(--border);
+                  border-radius: 11px;
+                  padding: 12px;
+                "
+              >
+                <p
+                  style="
+                    font-size: 0.77rem;
+                    color: var(--muted);
+                    margin-bottom: 7px;
+                  "
+                >
+                  💡 Members save 15% on every session
+                </p>
+                <button
+                  class="btn btn-ghost btn-sm btn-full"
+                  onclick="showPg('find')"
+                >
+                  ← Back to stations
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODALS -->
+    <div class="ov" id="rm-ov">
+      <div class="mb">
+        <div class="mhd">
+          <h3 id="mt">Reserve Station</h3>
+          <button class="mx" onclick="closeRM()">✕</button>
+        </div>
+        <div id="mb-body"></div>
+      </div>
+    </div>
+    <div class="ov" id="sm-ov">
+      <div class="mb">
+        <div class="smod">
+          <div class="sico sig">✓</div>
+          <h2>Booking Confirmed!</h2>
+          <p>Your charging slot has been reserved.</p>
+          <div class="refb" id="s-ref">PG-XXXX</div>
+          <div class="sdet" id="s-det"></div>
+          <div class="sbts">
+            <button class="btn btn-yellow" onclick="goPayNow()">
+              💳 Pay Now</button
+            ><button class="btn btn-ghost" onclick="closeSM()">
+              View Bookings
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ov" id="pm-ov">
+      <div class="mb">
+        <div class="smod">
+          <div class="sico siy">💰</div>
+          <h2>Payment Successful!</h2>
+          <p>Your session is confirmed and ready.</p>
+          <div class="refb" id="ps-ref">PG-XXXX</div>
+          <div class="sdet" id="ps-det"></div>
+          <button class="btn btn-yellow" onclick="closePM()">✓ Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+      <span class="ti" id="ti"></span>
+      <div>
+        <div class="tt" id="tt"></div>
+        <div class="ts2" id="ts2"></div>
+      </div>
+    </div>
+
+    <script defer src="js/stations.js"></script>
+    <script defer src="js/map.js"></script>
+    <script defer src="js/calculators.js"></script>
+    <script defer src="js/ui.js"></script>
+  </body>
+</html>
